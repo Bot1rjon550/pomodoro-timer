@@ -1,0 +1,81 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: "Poppins", sans-serif;
+}
+
+body {
+	min-height: 100vh;
+	background-color: black;
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.container {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 2em;
+	color: white;
+	background-color: rgb(225, 225, 225, 0.1);
+	border-radius: 2em;
+	padding: 2em 3em;
+}
+
+.title {
+	font-size: 3em;
+	font-family: "Pacifico", cursive;
+}
+
+hr {
+	width: 100%;
+	background-color: white;
+	height: 5px;
+	border-radius: 1em;
+	border: none;
+}
+
+.timer {
+	font-size: 10em;
+	font-weight: 900;
+	/* font-family: "Pacifico", cursive; */
+	font-family: "Shadows Into Light", cursive;
+}
+
+.timer:hover {
+	/* font-family: "Shadows Into Light", cursive; */
+	font-family: "Pacifico", cursive;
+}
+
+.button-wrapper {
+	display: flex;
+	gap: 1em;
+}
+
+button {
+	font-size: 1.5em;
+	background-color: rgb(225, 225, 225, 0.2);
+	color: white;
+	border: none;
+	padding: 0.5em 1em;
+	border-radius: 1em;
+	cursor: pointer;
+	/* font-family: "Shadows Into Light", cursive; */
+	font-family: "Shadows Into Light", cursive;
+
+	transition: 0.1s ease-in-out;
+}
+
+button:hover {
+	background-color: rgb(225, 225, 225, 0.4);
+	font-family: "Pacifico", cursive;
+	/* font-family: "Shadows Into Light", cursive; */
+	font-weight: 900;
+}
